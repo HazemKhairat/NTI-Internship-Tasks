@@ -1,0 +1,244 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.logo {
+  height: 48px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #d35400;
+}
+
+.main {
+  width: 100%;
+  height: 100vh;
+  background: url("https://www.engage.veented.com/bakery/wp-content/uploads/sites/27/2017/04/drew-coffman-1872.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container2 {
+  width: 40%;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.container2 h4 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.container2 h1 {
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+.container2 p {
+  font-size: 15px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.container2 button {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 3px;
+  background-color: #846605e9;
+  color: white;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.container2 button:hover {
+  background-color: white;
+  color: black;
+}
+
+.who_we_are {
+  padding: 80px 0;
+}
+
+.who_we_are .container {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.who_we_are .image,
+.who_we_are .content {
+  flex: 1;
+}
+
+.who_we_are .image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.who_we_are .content h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.who_we_are .content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.icon-list {
+  list-style: none;
+  padding: 0;
+}
+
+.icon-list li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+.icon-list i {
+  width: 44px;
+  height: 44px;
+  border-radius: 100%;
+  font-size: 20px;
+  top: 6px;
+  color: #8e7754;
+  border: 1px solid rgba(0, 0, 0, .15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.our_location {
+  background: #f8f8f8;
+  padding: 80px 0;
+}
+
+.our_location .container {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.our_location .image,
+.our_location .content {
+  flex: 1;
+}
+
+.our_location .image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.our_location .content h1 {
+  color: #303030;
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-family: "Alegreya";
+}
+
+.our_location .content p {
+  font-size: 16px;
+  font-family: "Alegreya Sans";
+  margin-bottom: 20px;
+  color: #555;
+}
+
+
+.our_baking {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.our_baking .container {
+  width: 80%;
+  margin: auto;
+}
+
+.our_baking h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.our_baking > .container > p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+.card h2 {
+  font-size: 22px;
+  margin: 20px 0 10px;
+  color: #333;
+}
+
+.card p {
+  font-size: 15px;
+  color: #666;
+  padding: 0 20px 20px;
+}
+
+
